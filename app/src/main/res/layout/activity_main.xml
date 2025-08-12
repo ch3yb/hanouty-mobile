@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+    <!-- Parts / Brands -->
+    <TextView
+            android:text="Hanouti"
+            android:layout_width="362dp"
+            android:layout_height="78dp" />
+
+    <TextView
+            android:text="Parts / Brand"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/textView" />
+
+    <Spinner
+            android:id="@+id/spinner_parts"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="16dp" />
+
+    <!-- Cars / Models -->
+    <TextView
+            android:text="Cars / Model"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+    <!-- Search Button -->
+    <Spinner
+            android:id="@+id/spinner_cars"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:layout_marginBottom="24dp" />
+
+    <Button
+            android:id="@+id/btn_search"
+            android:text="Search"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+</LinearLayout>

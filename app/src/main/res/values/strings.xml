@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">mobile</string>
+    <string-array name="parts_array">
+        <item>Engine</item>
+        <item>Brake</item>
+        <item>Battery</item>
+        <item>Tire</item>
+    </string-array>
+    <string-array name="cars_array">
+        <item>Toyota</item>
+        <item>BMW</item>
+        <item>Tesla</item>
+        <item>Ford</item>
+    </string-array>
+</resources>
